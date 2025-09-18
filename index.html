@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WYGINS+ Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Logo -->
+  <a href="index.html" class="logo">
+    <span>🪴</span>
+    <span>WELCOME!</span>
+  </a>
+
+  <!-- Cards -->
+  <div class="grid">
+    <a href="about.html" class="card about">
+     
+      About
+    </a>
+    <a href="cast.html" class="card cast">
+  
+      Cast
+    </a>
+    <a href="video.html" class="card video">
+  
+      Video
+    </a>
+    <a href="thankyou.html" class="card thankyou">
+
+      Thank You
+    </a>
+  </div>
+
+  <!-- Main heading -->
+  <div class="main-heading">Lost in Interactive Media</div>
+
+  <script>
+    const cards = document.querySelectorAll('.card');
+    cards.forEach(card => {
+      card.addEventListener('mouseenter', () => {
+        card.classList.add('active');
+      });
+      card.addEventListener('mouseleave', () => {
+        card.classList.remove('active');
+      });
+    });
+  </script>
+</body>
+</html>
